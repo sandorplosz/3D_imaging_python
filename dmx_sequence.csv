@@ -1,0 +1,13 @@
+# DMX dimming sequence: level (0-255 or N%), hold_s (seconds or "enter"), label
+level,hold_s,label
+255,0.5, -
+0,0.5, -
+255,0.5, -
+0,0.5, -
+255,2,L0_ground_truth
+128,2,L1
+64,2,L2
+32,2,L3
+16,2,L4
+8,2,L5
+0,0,off
